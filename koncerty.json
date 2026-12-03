@@ -2,34 +2,6 @@
  "source": "https://www.davidklenha.cz/#koncerty",
  "items": [
   {
-   "date": "2026-11-07",
-   "time": "19:30",
-   "place": "Karlovarské městské divadlo",
-   "title": "Hvězdy Jazzu",
-   "band": "Big Band Karlovy Vary"
-  },
-  {
-   "date": "2026-11-21",
-   "time": "19:00",
-   "place": "REDUTA Jazz Club",
-   "title": "Tony Bennett Tribute",
-   "band": "Jazz Quartet"
-  },
-  {
-   "date": "2026-11-21",
-   "time": "21:15",
-   "place": "REDUTA Jazz Club",
-   "title": "Jazz Duets",
-   "band": "Jazz Duets"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "18:00",
-   "place": "Praha",
-   "title": "Soukromý večer",
-   "band": "Jazz Trio"
-  },
-  {
    "date": "2026-12-28",
    "time": "19:00",
    "place": "REDUTA Jazz Club",
@@ -121,5 +93,5 @@
    "band": "Jazz Duets"
   }
  ],
- "updated": "2026-11-06T16:45Z"
+ "updated": "2026-12-03T17:17Z"
 }
